@@ -263,7 +263,9 @@ SAMPLE_QUIZZES = [
             ("What is the speed of light in a vacuum approximately?",
              "300,000 km/s", "150,000 km/s", "30,000 km/s", "500,000 km/s", "A"),
             ("Which blood cells help the body fight infections?",
-             "Red blood cells", "Platelets", "White blood cells", "Plasma", "C")
+             "Red blood cells", "Platelets", "White blood cells", "Plasma", "C"),
+            ("Which cell organelle contains chlorophyll?",
+             "Nucleus", "Chloroplast", "Mitochondria", "Ribosome", "B"),
         ],
     },
 ]
